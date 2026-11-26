@@ -38,6 +38,12 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
+## Visitor counter
+
+The footer shows the site-wide visit total. A browser tab counts once within 24 hours, including when reloaded or used to navigate between pages. The total starts with the first recorded visit after setup.
+
+Connect [Upstash Redis from the Vercel Marketplace](https://vercel.com/marketplace/upstash) to the portfolio project and redeploy. The API uses the integration's `KV_REST_API_URL` and `KV_REST_API_TOKEN`, or you can set `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` for an existing database. Run `vercel dev` with those variables configured to see the counter locally. The footer hides the count when the API is unavailable.
+
 ## Customization
 
 Portfolio content is maintained in [`src/config/site.ts`](src/config/site.ts).

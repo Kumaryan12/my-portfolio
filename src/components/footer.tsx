@@ -3,6 +3,7 @@ import { Shell, GapBand, SectionHeader } from "@/components/Layout";
 import { site } from "@/config/site";
 import { ArrowRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { VisitorCounter } from "@/components/visitor-counter";
 
 const QUOTES = [
   site.quote,
@@ -108,6 +109,7 @@ export function Footer() {
             </span>
             {site.location} · {localTime || "IST"}
           </p>
+          <VisitorCounter />
         </Shell>
       </div>
     </footer>
